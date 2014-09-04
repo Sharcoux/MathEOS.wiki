@@ -7,3 +7,5 @@ Ce projet initié sur une idée originale de Frédéric Marinoni et Ludovic Faub
 Le projet tente de donner accès à l'enseignement des mathématiques aux élèves en situation de handicap, mais propose aussi un outil moderne pour les élèves et enseignants qui souhaitent travailler avec un ordinateur.
 
 Vous pouvez trouver des informations sur le projet initial à l'adresse [bomehc.free.fr](http://bomehc.free.fr).
+
+Une première version de MathEOS sans installation peut se télécharger à partir de ce [lien](http://bomehc.free.fr)
