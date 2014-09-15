@@ -8,4 +8,4 @@ Le projet tente de donner accès à l'enseignement des mathématiques aux élèv
 
 Vous pouvez trouver des informations sur le projet initial à l'adresse [bomehc.free.fr](http://bomehc.free.fr).
 
-Une première version de MathEOS sans installation peut se télécharger à partir de ce lien [MathEOS.zip](http://bomehc.free.fr/bomehc/1.1/MathEOS.zip)
+Une première version de MathEOS sans installation peut se télécharger à partir de ce lien [MathEOS.zip](http://lecoleopensource.fr/matheos/matheos/1.0/MathEOS.zip)
