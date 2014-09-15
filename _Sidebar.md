@@ -1,2 +1,2 @@
 ## Téléchargements
-  - [MathEOS.zip](http://bomehc.free.fr/bomehc/1.1/MathEOS.zip)
+  - [MathEOS.zip](http://lecoleopensource.fr/matheos/matheos/1.0/MathEOS.zip)
