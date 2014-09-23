@@ -8,4 +8,4 @@ Le projet tente de donner accès à l'enseignement des mathématiques aux élèv
 
 Vous pouvez trouver des informations sur le projet à l'adresse [lecoleopensource.fr/matheos](http://lecoleopensource.fr/matheos/).
 
-Une première version de MathEOS sans installation peut se télécharger à partir de ce lien [MathEOS.zip](http://lecoleopensource.fr/matheos/matheos/1.0/MathEOS.zip)
+Vous pouvez trouver les différentes versions disponibles dans la colonne à droite.
